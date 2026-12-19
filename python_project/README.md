@@ -22,10 +22,10 @@
 - Windows và macOS: Python tải từ [python.org](https://www.python.org/downloads/) đã có sẵn tkinter (khi cài trên Windows nhớ giữ mục *tcl/tk and IDLE*). Ubuntu/Debian: `sudo apt install python3-tk`.
 
 ```bash
-git clone https://github.com/
-masterchef-vn/quan-ly-diem.git
-cd quan-ly-diem
+git clone https://github.com
+cd Quan_ly_diem/python_project
 python quan_ly_diem.py
+
 ```
 
 ## Cấu trúc mã nguồn
